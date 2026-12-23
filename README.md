@@ -12,18 +12,10 @@
 
 ---
 
-### `whoami`
+<div align="center">
+  <img src="./neofetch.svg" alt="rishu@bits-pilani ASCII Neofetch" width="100%" />
+</div>
 
-```ts
-const rishu = {
-  school: "BITS Pilani (Class of 2030)",
-  degrees: ["M.Sc. Mathematics", "B.E. Mathematics & Computing"], // yes, I voluntarily chose double the proofs
-  currentStatus: "SWE, systems, AI, or quant — shipping real stuff until one sticks",
-  dayJob: "Associate @ PIEDS (E-Summit) & Peer Mentor @ BITS Pilani",
-  superpower: "Turning 'this should be a quick weekend script' into 58 Vercel deployments",
-  funFact: "Upgraded from Semiconductors to Mathematics after 1st year; still debugging CSS centering",
-};
-```
 
 I build **full-stack web apps, developer tools, and AI utilities** — mostly in TypeScript, React, Next.js, Node.js, and Python. When I'm not shipping internal tools for **PIEDS (BITS Pilani)** or convincing PostgreSQL to behave, I'm probably automating something that originally took me 5 minutes to do manually.
 
