@@ -1,7 +1,8 @@
 <div align="center">
 
-# Hey, I'm Rishu 👋
-### *Studying two Math degrees at BITS Pilani so I can still miss an off-by-one error in JavaScript.*
+# Hey, I'm Rishu
+
+Second-year student at BITS Pilani doing M.Sc. Mathematics + B.E. Mathematics & Computing (yes, I signed up for two math degrees and still reach for a calculator for 7 * 8).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rishu.bitsian.me-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rishu.bitsian.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishu_Raj_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishu-raj-gupta/)
@@ -10,55 +11,53 @@
 
 </div>
 
----
-
 <div align="center">
   <img src="./neofetch.svg" alt="rishu@bits-pilani ASCII Neofetch" width="100%" />
 </div>
 
+I mostly build full-stack web apps, dev tools, and small utilities in TypeScript, React, Next.js, Node, and Python. Still figuring out where I want to land long term (SWE, systems, AI, or quant), so for now I'm just getting solid at the basics and shipping enough real things to see what sticks.
 
-I build **full-stack web apps, developer tools, and AI utilities** — mostly in TypeScript, React, Next.js, Node.js, and Python. When I'm not shipping internal tools for **PIEDS (BITS Pilani)** or convincing PostgreSQL to behave, I'm probably automating something that originally took me 5 minutes to do manually.
+At campus I'm part of **PIEDS (E-Summit)** where I end up writing internal tools whenever a spreadsheet gets too painful, and I mentor freshers through **PMP**.
 
 ---
 
-### Stuff I Actually Shipped (That Didn't Die in `localhost:3000`)
+### Things I've Built
 
-| Project | What It Actually Does | Stack | Live |
+| Project | What it does | Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **[GitHub-Graph](https://github.com/mr-rishuraj/github-graph)** | Parses entire repos with Babel AST into an interactive dependency graph so you don't have to open 50 tabs just to understand one codebase. | `TypeScript` `React` `Express` `Babel AST` `Docker` | [Live](https://github-graph-one.vercel.app) |
-| **[Tactly](https://github.com/mr-rishuraj/tactly)** | AI communication copilot that rewrites your spicy drafts into diplomatic gold across LinkedIn, Gmail, WhatsApp & Slack. *(Retired startup experiment, alive in code.)* | `Next.js` `TypeScript` `Gemini / OpenAI` `Supabase` `Chrome MV3` | [Live](https://tactly-ai.vercel.app) |
-| **[Docify](https://github.com/mr-rishuraj/docify)** | Turns raw Markdown or any GitHub README into a sleek, readable, shareable doc — because nobody enjoys squinting at plain `.md` files. | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://docify-doc.vercel.app) |
-| **[File Publisher](https://github.com/mr-rishuraj/file-publisher)** | Upload PDFs, images, or Word docs and get crisp short links that self-destruct in 7 days. Like Snapchat, but for resumes and pitch decks. | `React` `Node.js` `Express` `Supabase` `PostgreSQL` | — |
-| **[LeetCode Companies](https://github.com/mr-rishuraj/leetcode-companies)** | Chrome extension that whispers which companies actually ask a LeetCode problem (and how recently) right inside the page. Grinding, now with stats. | `JavaScript` `Chrome Extension` `HTML/CSS` | — |
-| **[FormThreads](https://github.com/mr-rishuraj/formThreads)** | Made forms feel like Gmail threads with real-time Q&A and role-based admin panels. Battle-tested on ~100 applicants during PIEDS recruitment. | `React` `TypeScript` `Tailwind` `Supabase RLS` | [Live](https://form-threads.vercel.app) |
+| **[GitHub-Graph](https://github.com/mr-rishuraj/github-graph)** | Parses a repo with Babel AST and turns it into an interactive dependency graph so you don't have to open 40 files just to trace one import. | TypeScript, React, Express, Docker | [Live](https://github-graph-one.vercel.app) |
+| **[Tactly](https://github.com/mr-rishuraj/tactly)** | AI writing copilot that fixes awkward drafts across LinkedIn, Gmail, WhatsApp, and Slack. Tested it as a startup idea, learned a lot, moved on. | Next.js, TypeScript, Gemini, Supabase | [Live](https://tactly-ai.vercel.app) |
+| **[Docify](https://github.com/mr-rishuraj/docify)** | Turns Markdown or any GitHub README into a clean, readable, shareable page with themes and a table of contents. | Next.js, TypeScript, Tailwind | [Live](https://docify-doc.vercel.app) |
+| **[File Publisher](https://github.com/mr-rishuraj/file-publisher)** | Upload a PDF, image, or doc and get a short link that expires in 7 days. Handy when you don't want Google Drive permission headaches. | React, Node, Express, Supabase | - |
+| **[LeetCode Companies](https://github.com/mr-rishuraj/leetcode-companies)** | Chrome extension showing which companies actually ask a LeetCode problem and how recently, right on the problem page. | JavaScript, Chrome Extension | - |
+| **[FormThreads](https://github.com/mr-rishuraj/formThreads)** | Made forms look and work like Gmail threads with real-time Q&A and an admin panel. Used it for ~100 applicants during PIEDS recruitment. | React, TypeScript, Supabase | [Live](https://form-threads.vercel.app) |
 
-> **Honorable Mentions:** **[VARSH](https://github.com/mr-rishuraj/varsh)** *(1st Place, BITSpreneur — connecting restaurants with biodiesel makers)* · **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** *(AI that brutally grades your LinkedIn profile like a recruiter)* · **[IGNITE 2026](https://github.com/mr-rishuraj/final-ignite)** *(PIEDS × BITS Pilani Global Innovation Summit site)*
-
----
-
-### Weapons of Choice
-
-- **Languages:** `TypeScript` · `JavaScript` · `Python` · `C` · `SQL`
-- **Frontend:** `React` · `Next.js` · `Tailwind CSS` · `React Native` · `Framer Motion`
-- **Backend & Data:** `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `Prisma` · `Supabase` · `REST / SSE`
-- **AI & Tooling:** `Gemini API` · `OpenAI` · `AST Parsing` · `Docker` · `Vercel` · `Git`
+Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[IGNITE 2026](https://github.com/mr-rishuraj/final-ignite)** (PIEDS x BITS Pilani summit site).
 
 ---
 
-### Side Quests & Lore
+### What I Usually Use
 
-- **1st Place — BITSpreneur** *(built & pitched [VARSH](https://varsh-bits.vercel.app) from scratch)*
-- **2nd Place — Bluelearn Hackathon**
-- **Associate & Tech Builder @ PIEDS, BITS Pilani** *(100+ founder/speaker outreach, 200+ stakeholders, plus internal apps so the team stops living in spreadsheets)*
-- **Peer Mentor @ BITS Pilani (PMP)** *(helping freshers survive campus & academics)*
-- **Freelance Web Dev** since 2020 *(shipped prototypes for early-stage startups — including a Tinder-for-book-summaries app, which is somehow a real sentence on my resume)*
+- **Languages:** TypeScript, JavaScript, Python, C, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, React Native, Framer Motion
+- **Backend & DB:** Node.js, Express, FastAPI, PostgreSQL, Prisma, Supabase
+- **Tools & AI:** Gemini API, OpenAI, Babel AST, Docker, Vercel, Git
+
+---
+
+### Outside of Code
+
+- Won **1st place at BITSpreneur** building and pitching [VARSH](https://varsh-bits.vercel.app), and **2nd place at Bluelearn Hackathon**.
+- **Associate at PIEDS, BITS Pilani**: reached out to 100+ founders and speakers, handled 200+ stakeholders, and built internal tools for recruitment and outreach.
+- **Peer Mentor (PMP)** at BITS Pilani, helping first-years figure out campus life.
+- Freelanced on web apps since 2020 for small startups (yes, one of them was genuinely a Tinder-style app for book summaries).
 
 ---
 
 <div align="center">
 
-**Looking for SWE / Full-Stack internships — if you have interesting problems (and working coffee machines), let's talk.**
+Open to SWE / Full-Stack internships. If you're working on something interesting, feel free to reach out.
 
-[rishu.bitsian.me](https://rishu.bitsian.me) · [LinkedIn](https://www.linkedin.com/in/rishu-raj-gupta/) · [07rishuraj@gmail.com](mailto:07rishuraj@gmail.com)
+[rishu.bitsian.me](https://rishu.bitsian.me) | [LinkedIn](https://www.linkedin.com/in/rishu-raj-gupta/) | [07rishuraj@gmail.com](mailto:07rishuraj@gmail.com)
 
 </div>
