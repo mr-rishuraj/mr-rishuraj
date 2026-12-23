@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="Rishu Raj Gupta ASCII Neofetch Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 560" width="990" height="560" role="img" aria-label="Rishu Raj Gupta ASCII Neofetch Card">
   <style>
     .ascii {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -16,15 +16,13 @@
     }
   </style>
 
-  <!-- Outer background & terminal window -->
-  <rect x="1" y="1" width="978" height="558" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="1" y="1" width="988" height="558" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
   <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
   <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
   <circle cx="68" cy="24" r="6" fill="#27c93f"/>
-  <text x="490" y="29" text-anchor="middle" class="title">rishu@bits-pilani: ~</text>
-  <line x1="2" y1="46" x2="978" y2="46" stroke="#30363d" stroke-width="1"/>
+  <text x="495" y="29" text-anchor="middle" class="title">rishu@bits-pilani: ~</text>
+  <line x1="2" y1="46" x2="988" y2="46" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Colored ASCII Portrait -->
   <g class="ascii">
   <text x="26" y="75.0" xml:space="preserve"><tspan fill="#844830">-</tspan><tspan fill="#905430">-</tspan><tspan fill="#844830">-:--</tspan><tspan fill="#84483c">-</tspan><tspan fill="#784830">:</tspan><tspan fill="#483c30">.</tspan><tspan fill="#543c30">:</tspan><tspan fill="#78483c">:</tspan><tspan fill="#6c4830">:</tspan><tspan fill="#6c483c">:</tspan><tspan fill="#6c4830">::</tspan><tspan fill="#6c3c30">:</tspan><tspan fill="#784830">:</tspan><tspan fill="#785430">-</tspan><tspan fill="#78543c">-</tspan><tspan fill="#786048">-</tspan><tspan fill="#483c30">:</tspan><tspan fill="#60483c">:</tspan><tspan fill="#846048">-</tspan><tspan fill="#845448">-</tspan><tspan fill="#78483c">:</tspan><tspan fill="#78543c">-</tspan><tspan fill="#784830">:</tspan><tspan fill="#783c30">:</tspan><tspan fill="#78483c">:</tspan><tspan fill="#784830">:</tspan><tspan fill="#6c4830">:</tspan><tspan fill="#60483c">:</tspan><tspan fill="#483c30">.</tspan><tspan fill="#603c30">:</tspan><tspan fill="#603c24">:</tspan><tspan fill="#603c30">:::</tspan><tspan fill="#6c3c30">:</tspan><tspan fill="#603c30">:</tspan><tspan fill="#482424">.</tspan><tspan fill="#543c30">:</tspan><tspan fill="#6c6048">-</tspan><tspan fill="#543c3c">:</tspan><tspan fill="#483c30">.:</tspan><tspan fill="#543c3c">:</tspan><tspan fill="#54483c">:</tspan><tspan fill="#544824">:</tspan><tspan fill="#fcf0a8">#</tspan><tspan fill="#fce4a8">%</tspan><tspan fill="#fcd890">#</tspan><tspan fill="#fcd884">*#******</tspan><tspan fill="#fce490">%</tspan><tspan fill="#fcd890">##%</tspan><tspan fill="#fce49c">%</tspan><tspan fill="#fce490">#</tspan><tspan fill="#fcd890">#</tspan><tspan fill="#fccc84">*</tspan><tspan fill="#fcd884">**</tspan><tspan fill="#fccc84">**</tspan><tspan fill="#fcd884">**</tspan><tspan fill="#fcd890">**</tspan><tspan fill="#fcd884">*</tspan><tspan fill="#fccc84">****</tspan><tspan fill="#f0cc84">***</tspan></text>
   <text x="26" y="86.4" xml:space="preserve"><tspan fill="#844830">:</tspan><tspan fill="#904830">-</tspan><tspan fill="#90543c">-</tspan><tspan fill="#84543c">-</tspan><tspan fill="#784830">:</tspan><tspan fill="#844830">-</tspan><tspan fill="#84543c">-</tspan><tspan fill="#604830">:</tspan><tspan fill="#3c3c30">.</tspan><tspan fill="#543c3c">:</tspan><tspan fill="#784830">:</tspan><tspan fill="#78483c">-</tspan><tspan fill="#6c4830">:</tspan><tspan fill="#603c24">:</tspan><tspan fill="#6c483c">:</tspan><tspan fill="#84483c">-</tspan><tspan fill="#90543c">-</tspan><tspan fill="#845448">-</tspan><tspan fill="#78483c">:</tspan><tspan fill="#845448">-</tspan><tspan fill="#483c30">:</tspan><tspan fill="#544830">:</tspan><tspan fill="#906048">-</tspan><tspan fill="#845448">-</tspan><tspan fill="#78483c">:</tspan><tspan fill="#6c4830">:</tspan><tspan fill="#6c3c30">:</tspan><tspan fill="#784830">:</tspan><tspan fill="#84483c">-</tspan><tspan fill="#84543c">-</tspan><tspan fill="#784830">:</tspan><tspan fill="#6c483c">:</tspan><tspan fill="#483030">.</tspan><tspan fill="#603c30">:</tspan><tspan fill="#603c24">:</tspan><tspan fill="#603030">:</tspan><tspan fill="#603c30">::</tspan><tspan fill="#6c3c30">:</tspan><tspan fill="#603c30">:</tspan><tspan fill="#482424">.</tspan><tspan fill="#603c30">:</tspan><tspan fill="#786054">-</tspan><tspan fill="#54483c">:</tspan><tspan fill="#3c3024">.</tspan><tspan fill="#483c30">:</tspan><tspan fill="#544830">:</tspan><tspan fill="#543c30">:</tspan><tspan fill="#30240c">.</tspan><tspan fill="#fcf0a8">#%</tspan><tspan fill="#fcd890">#</tspan><tspan fill="#fcd884">*</tspan><tspan fill="#fcd890">#*</tspan><tspan fill="#fcd884">*****</tspan><tspan fill="#fce490">%</tspan><tspan fill="#fcd890">*##</tspan><tspan fill="#fcf0a8">%</tspan><tspan fill="#fcd890">##</tspan><tspan fill="#f0cc84">****</tspan><tspan fill="#fccc84">*</tspan><tspan fill="#fcd884">*</tspan><tspan fill="#fccc84">**</tspan><tspan fill="#fcd890">*</tspan><tspan fill="#fccc84">*</tspan><tspan fill="#fcd884">*</tspan><tspan fill="#f0cc84">*</tspan><tspan fill="#fccc84">**</tspan><tspan fill="#f0cc84">***</tspan></text>
@@ -69,26 +67,24 @@
   <text x="26" y="531.0" xml:space="preserve"><tspan fill="#fc9054">*</tspan><tspan fill="#f08454">+</tspan><tspan fill="#a8543c">-</tspan><tspan fill="#783024">:</tspan><tspan fill="#6c2418">::</tspan><tspan fill="#542418">.</tspan><tspan fill="#3c1818">..</tspan><tspan fill="#482424">.</tspan><tspan fill="#3c3030">..</tspan><tspan fill="#3c3024">.</tspan><tspan fill="#3c2418">.</tspan><tspan fill="#3c2424">.</tspan><tspan fill="#483030">.</tspan><tspan fill="#302424">.</tspan><tspan fill="#6c606c">-</tspan><tspan fill="#786c78">-</tspan><tspan fill="#60606c">--</tspan><tspan fill="#606060">-</tspan><tspan fill="#545460">:</tspan><tspan fill="#545454">:</tspan><tspan fill="#484854">::</tspan><tspan fill="#483c48">:</tspan><tspan fill="#3c3c48">:.</tspan><tspan fill="#30303c">.</tspan><tspan fill="#303c48">.</tspan><tspan fill="#30303c">.</tspan><tspan fill="#24303c">.</tspan><tspan fill="#243030">.</tspan><tspan fill="#242430">.</tspan><tspan fill="#243030">.</tspan><tspan fill="#24303c">.</tspan><tspan fill="#243030">.</tspan><tspan fill="#242430">..</tspan><tspan fill="#182430">.</tspan><tspan fill="#181830">..                 </tspan><tspan fill="#c0a86c">+</tspan><tspan fill="#f0c06c">*</tspan><tspan fill="#f0cc78">*</tspan><tspan fill="#fcd890">*</tspan><tspan fill="#d8a86c">+</tspan><tspan fill="#e4b46c">+</tspan><tspan fill="#f0c078">*</tspan><tspan fill="#fcd884">*</tspan><tspan fill="#f0cc78">*</tspan><tspan fill="#f0c078">***</tspan><tspan fill="#d8b46c">+</tspan><tspan fill="#f0c078">*</tspan><tspan fill="#f0cc78">*</tspan><tspan fill="#fccc84">*</tspan><tspan fill="#f0c078">*</tspan><tspan fill="#a86c3c">=</tspan><tspan fill="#6c3000">:</tspan><tspan fill="#6c2400">::</tspan><tspan fill="#78240c">:</tspan><tspan fill="#843018">::</tspan></text>
   </g>
 
-  <!-- Neofetch Readout -->
   <g>
   <text x="562" y="92" class="info" font-weight="700" xml:space="preserve"><tspan fill="#f2b860">rishu</tspan><tspan fill="#58a6ff">@bits-pilani</tspan></text>
-  <text x="562" y="119" class="info" fill="#30363d" xml:space="preserve">────────────────────────────────────</text>
-  <text x="562" y="146" class="info" xml:space="preserve"><tspan fill="#f2b860">OS:      </tspan><tspan fill="#e6edf3">BITS Pilani (Class of 2030)</tspan></text>
+  <text x="562" y="119" class="info" fill="#30363d" xml:space="preserve">------------------------------------</text>
+  <text x="562" y="146" class="info" xml:space="preserve"><tspan fill="#f2b860">School:  </tspan><tspan fill="#e6edf3">BITS Pilani (Class of 2030)</tspan></text>
   <text x="562" y="173" class="info" xml:space="preserve"><tspan fill="#f2b860">Degrees: </tspan><tspan fill="#e6edf3">M.Sc. Math + B.E. Math &amp; Comp</tspan></text>
-  <text x="562" y="200" class="info" xml:space="preserve"><tspan fill="#8b949e">         </tspan><tspan fill="#8b949e">(yes, double the proofs)</tspan></text>
-  <text x="562" y="227" class="info" xml:space="preserve"><tspan fill="#f2b860">Role:    </tspan><tspan fill="#e6edf3">Full-Stack SWE · Tech @ PIEDS</tspan></text>
+  <text x="562" y="200" class="info" xml:space="preserve"><tspan fill="#8b949e">         </tspan><tspan fill="#8b949e">(still use a calculator for 7*8)</tspan></text>
+  <text x="562" y="227" class="info" xml:space="preserve"><tspan fill="#f2b860">Role:    </tspan><tspan fill="#e6edf3">Full-Stack Dev, Tech @ PIEDS</tspan></text>
   <text x="562" y="254" class="info" xml:space="preserve"><tspan fill="#f2b860">Host:    </tspan><tspan fill="#e6edf3">Pilani / Bhopal, India</tspan></text>
-  <text x="562" y="281" class="info" xml:space="preserve"><tspan fill="#f2b860">Shell:   </tspan><tspan fill="#e6edf3">TypeScript · Python · SQL · C</tspan></text>
-  <text x="562" y="308" class="info" xml:space="preserve"><tspan fill="#f2b860">Stack:   </tspan><tspan fill="#e6edf3">React · Next.js · Node · FastAPI</tspan></text>
-  <text x="562" y="335" class="info" xml:space="preserve"><tspan fill="#f2b860">DB:      </tspan><tspan fill="#e6edf3">PostgreSQL · Prisma · Supabase</tspan></text>
-  <text x="562" y="362" class="info" xml:space="preserve"><tspan fill="#f2b860">AI:      </tspan><tspan fill="#e6edf3">Gemini · OpenAI · Babel AST</tspan></text>
-  <text x="562" y="389" class="info" xml:space="preserve"><tspan fill="#f2b860">Uptime:  </tspan><tspan fill="#e6edf3">395 commits &amp; 58 Vercel deploys</tspan></text>
-  <text x="562" y="416" class="info" xml:space="preserve"><tspan fill="#f2b860">Awards:  </tspan><tspan fill="#e6edf3">1st BITSpreneur · 2nd Bluelearn</tspan></text>
-  <text x="562" y="443" class="info" xml:space="preserve"><tspan fill="#f2b860">Bug:     </tspan><tspan fill="#ffa657">Still misses off-by-one in JS</tspan></text>
-  <text x="562" y="470" class="info" xml:space="preserve"><tspan fill="#f2b860">Status:  </tspan><tspan fill="#3fb950">Open to SWE / Full-Stack Interns</tspan></text>
+  <text x="562" y="281" class="info" xml:space="preserve"><tspan fill="#f2b860">Langs:   </tspan><tspan fill="#e6edf3">TypeScript, JS, Python, C, SQL</tspan></text>
+  <text x="562" y="308" class="info" xml:space="preserve"><tspan fill="#f2b860">Stack:   </tspan><tspan fill="#e6edf3">React, Next.js, Node, FastAPI</tspan></text>
+  <text x="562" y="335" class="info" xml:space="preserve"><tspan fill="#f2b860">Data:    </tspan><tspan fill="#e6edf3">PostgreSQL, Prisma, Supabase</tspan></text>
+  <text x="562" y="362" class="info" xml:space="preserve"><tspan fill="#f2b860">AI/AST:  </tspan><tspan fill="#e6edf3">Gemini, OpenAI, Babel AST</tspan></text>
+  <text x="562" y="389" class="info" xml:space="preserve"><tspan fill="#f2b860">Commits: </tspan><tspan fill="#e6edf3">395 this year (mostly at night)</tspan></text>
+  <text x="562" y="416" class="info" xml:space="preserve"><tspan fill="#f2b860">Wins:    </tspan><tspan fill="#e6edf3">1st BITSpreneur, 2nd Bluelearn</tspan></text>
+  <text x="562" y="443" class="info" xml:space="preserve"><tspan fill="#f2b860">Habit:   </tspan><tspan fill="#ffa657">Over-engineering small scripts</tspan></text>
+  <text x="562" y="470" class="info" xml:space="preserve"><tspan fill="#f2b860">Status:  </tspan><tspan fill="#3fb950">Open to SWE / Full-Stack roles</tspan></text>
   </g>
 
-  <!-- Terminal Palette Swatches -->
   <g>
   <rect x="562" y="509" width="28" height="16" rx="4" fill="#ff5f56"/>
   <rect x="598" y="509" width="28" height="16" rx="4" fill="#f2b860"/>
