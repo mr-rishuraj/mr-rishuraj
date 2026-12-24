@@ -29,8 +29,10 @@ At campus I'm part of **PIEDS (E-Summit)** where I end up writing internal tools
 | **[Tactly](https://github.com/mr-rishuraj/tactly)** | AI writing copilot that fixes awkward drafts across LinkedIn, Gmail, WhatsApp, and Slack. Tested it as a startup idea, learned a lot, moved on. | Next.js, TypeScript, Gemini, Supabase | [Live](https://tactly-ai.vercel.app) |
 | **[Docify](https://github.com/mr-rishuraj/docify)** | Turns Markdown or any GitHub README into a clean, readable, shareable page with themes and a table of contents. | Next.js, TypeScript, Tailwind | [Live](https://docify-doc.vercel.app) |
 | **[File Publisher](https://github.com/mr-rishuraj/file-publisher)** | Upload a PDF, image, or doc and get a short link that expires in 7 days. Handy when you don't want Google Drive permission headaches. | React, Node, Express, Supabase | - |
-| **[LeetCode Companies](https://github.com/mr-rishuraj/leetcode-companies)** | Chrome extension showing which companies actually ask a LeetCode problem and how recently, right on the problem page. | JavaScript, Chrome Extension | - |
+| **[Temp-Mail Generator](https://github.com/mr-rishuraj/temp-mail-generator)** | Disposable email app with a custom Node.js SMTP server, auto-expiring Supabase inboxes, rate limiting, and sandboxed HTML email viewing. | React, Express, SMTP, Supabase | - |
 | **[FormThreads](https://github.com/mr-rishuraj/formThreads)** | Made forms look and work like Gmail threads with real-time Q&A and an admin panel. Used it for ~100 applicants during PIEDS recruitment. | React, TypeScript, Supabase | [Live](https://form-threads.vercel.app) |
+
+If you want a Chrome extension that shows which company asked which LeetCode question, I do have a [repo for it](https://github.com/mr-rishuraj/leetcode-companies).
 
 Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[IGNITE 2026](https://github.com/mr-rishuraj/final-ignite)** (PIEDS x BITS Pilani summit site).
 
