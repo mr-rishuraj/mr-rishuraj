@@ -4,7 +4,7 @@
 
 Second-year student at BITS Pilani doing M.Sc. Mathematics + B.E. Mathematics & Computing (yes, I signed up for two math degrees and still reach for a calculator for 77 + 33).
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rishu.bitsian.me-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rishu.bitsian.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rishuraj.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rishuraj.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishu_Raj_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishu-raj-gupta/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-MR__RISHU-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MR_RISHU/)
 [![Email](https://img.shields.io/badge/Email-07rishuraj@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:07rishuraj@gmail.com)
@@ -34,7 +34,7 @@ At campus I'm part of **PIEDS (E-Summit)** where I end up writing internal tools
 
 If you want a Chrome extension that shows which company asked which LeetCode question, I do have a [repo for it](https://github.com/mr-rishuraj/leetcode-companies).
 
-Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[IGNITE 2026](https://github.com/mr-rishuraj/final-ignite)** (PIEDS x BITS Pilani summit site).
+Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[E-Summit 2026](https://esummit.pieds-st.in/)** (PIEDS x BITS Pilani summit site).
 
 ---
 
@@ -60,6 +60,6 @@ Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at
 
 Open to SWE / Full-Stack internships. If you're working on something interesting, feel free to reach out.
 
-[rishu.bitsian.me](https://rishu.bitsian.me) | [LinkedIn](https://www.linkedin.com/in/rishu-raj-gupta/) | [07rishuraj@gmail.com](mailto:07rishuraj@gmail.com)
+[rishuraj.vercel.app](https://rishuraj.vercel.app) | [rishu.bitsian.me](https://rishu.bitsian.me) | [LinkedIn](https://www.linkedin.com/in/rishu-raj-gupta/) | [07rishuraj@gmail.com](mailto:07rishuraj@gmail.com)
 
 </div>
