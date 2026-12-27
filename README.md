@@ -4,7 +4,7 @@
 
 Second-year student at BITS Pilani doing M.Sc. Mathematics + B.E. Mathematics & Computing (yes, I signed up for two math degrees and still reach for a calculator for 77 + 33).
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rishuraj.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rishuraj.vercel.app)
+[![Portfolio](./portfolio-badge.svg)](https://rishuraj.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishu_Raj_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishu-raj-gupta/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-MR__RISHU-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/MR_RISHU/)
 [![Email](https://img.shields.io/badge/Email-07rishuraj@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:07rishuraj@gmail.com)
