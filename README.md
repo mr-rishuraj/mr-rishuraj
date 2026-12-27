@@ -2,7 +2,7 @@
 
 # Hey, I'm Rishu
 
-Second-year student at BITS Pilani doing M.Sc. Mathematics + B.E. Mathematics & Computing (yes, I signed up for two math degrees and still reach for a calculator for 7 * 8).
+Second-year student at BITS Pilani doing M.Sc. Mathematics + B.E. Mathematics & Computing (yes, I signed up for two math degrees and still reach for a calculator for 77 + 33).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rishu.bitsian.me-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rishu.bitsian.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishu_Raj_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishu-raj-gupta/)
