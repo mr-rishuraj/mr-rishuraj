@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="28" role="img" aria-label="PORTFOLIO: RISHURAJ.VERCEL.APP">
+  <title>PORTFOLIO: RISHURAJ.VERCEL.APP</title>
+  <g shape-rendering="crispEdges">
+    <rect width="108" height="28" fill="#555"/>
+    <rect x="108" width="174" height="28" fill="#111827"/>
+  </g>
+  <g fill="#fff">
+    <polygon points="16,9 22,19 10,19"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="635" y="175" textLength="690" fill="#fff">PORTFOLIO</text>
+    <text transform="scale(.1)" x="1950" y="175" textLength="1480" fill="#fff" font-weight="bold">RISHURAJ.VERCEL.APP</text>
+  </g>
+</svg>
