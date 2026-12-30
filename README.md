@@ -30,11 +30,11 @@ At campus I'm part of **PIEDS (E-Summit)** where I end up writing internal tools
 | **[Docify](https://github.com/mr-rishuraj/docify)** | Turns Markdown or any GitHub README into a clean, readable, shareable page with themes and a table of contents. | Next.js, TypeScript, Tailwind | [Live](https://docify-doc.vercel.app) |
 | **[File Publisher](https://github.com/mr-rishuraj/file-publisher)** | Upload a PDF, image, or doc and get a short link that expires in 7 days. Handy when you don't want Google Drive permission headaches. | React, Node, Express, Supabase | - |
 | **[Temp-Mail Generator](https://github.com/mr-rishuraj/temp-mail-generator)** | Disposable email app with a custom Node.js SMTP server, auto-expiring Supabase inboxes, rate limiting, and sandboxed HTML email viewing. | React, Express, SMTP, Supabase | - |
-| **[FormThreads](https://github.com/mr-rishuraj/formThreads)** | Made forms look and work like Gmail threads with real-time Q&A and an admin panel. Used it for ~100 applicants during PIEDS recruitment. | React, TypeScript, Supabase | [Live](https://form-threads.vercel.app) |
+| **[Auth From Scratch](https://github.com/mr-rishuraj/building-auth-from-scratch)** | Notes app with auth and RBAC written by hand (no auth libraries): salted `scrypt` hashes, SHA-256 cookie sessions, CSRF/rate-limit guards, and a side-by-side JWT comparison. | Node.js, Express 5, SQLite, React | - |
 
 If you want a Chrome extension that shows which company asked which LeetCode question, I do have a [repo for it](https://github.com/mr-rishuraj/leetcode-companies).
 
-Also worth a look: **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[E-Summit 2026](https://esummit.pieds-st.in/)** (PIEDS x BITS Pilani summit site).
+Also worth a look: **[FormThreads](https://github.com/mr-rishuraj/formThreads)** (Gmail-style Q&A threads used by ~100 PIEDS applicants), **[VARSH](https://github.com/mr-rishuraj/varsh)** (won 1st at BITSpreneur, connects restaurants with biodiesel makers), **[One-Upp](https://github.com/mr-rishuraj/one-up-frontend)** (honest AI feedback on LinkedIn profiles), and **[E-Summit 2026](https://esummit.pieds-st.in/)** (PIEDS x BITS Pilani summit site).
 
 ---
 
